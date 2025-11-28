@@ -1,0 +1,49 @@
+user@users-iMac ~ % mkdir linux_practice
+user@users-iMac ~ % cd linux_practice
+user@users-iMac linux_practice % mkdir project logs
+user@users-iMac linux_practice % ls
+logs	project
+user@users-iMac linux_practice % cd project
+user@users-iMac project % touch app.txt notes.txt tasks.txt
+user@users-iMac project % ls
+app.txt		notes.txt	tasks.txt
+user@users-iMac project % ls -l
+total 0
+-rw-r--r--  1 user  staff  0 Nov 28 09:48 app.txt
+-rw-r--r--  1 user  staff  0 Nov 28 09:48 notes.txt
+-rw-r--r--  1 user  staff  0 Nov 28 09:48 tasks.txt
+user@users-iMac project % cd . 
+user@users-iMac project % cd ..
+user@users-iMac linux_practice % cd logs
+user@users-iMac logs % touch activity.log
+user@users-iMac logs % vim activity.log
+user@users-iMac logs % tail -n 2 activity.log 
+The lights flickered for a moment, then the whole room fell silent.
+He paused at the crossroads, unsure which path felt right anymore.
+user@users-iMac logs % head -n 2 activity.log
+The morning breeze carried the smell of fresh rain across the fields.
+She opened the old wooden box and found a photo she had never seen before.
+user@users-iMac logs % ls
+activity.log
+user@users-iMac logs % cd ..
+user@users-iMac linux_practice % mkdir commands
+user@users-iMac linux_practice % cd commands
+user@users-iMac commands % touch commands.log
+user@users-iMac commands % rm commands.log
+user@users-iMac commands % ls
+user@users-iMac commands % cd .. 
+user@users-iMac linux_practice % rm -r commands
+user@users-iMac linux_practice % touch commands_log.txt
+user@users-iMac ~ % cd linux_practice
+user@users-iMac linux_practice % cd project
+user@users-iMac project % vim app.txt
+user@users-iMac project % nano notes.txt
+user@users-iMac project %   
+Last login: Fri Nov 28 15:08:59 on ttys000
+user@users-iMac ~ % cd Vardan_Sargsyan/linux_practice/project
+user@users-iMac project % grep -n "be" tasks.txt
+1:1. be minimum junior lvl programmer
+2:2. be a cybersecurity programmer
+3:3. be a red teaming cybersecurity programmer in a company
+user@users-iMac project % grep -o "be" tasks.txt | wc -l
+
